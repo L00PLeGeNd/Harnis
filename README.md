@@ -1,5 +1,7 @@
 # Harnis
 
+[中文说明](README.zh-CN.md) · Gitee: [loopisme/harnis](https://gitee.com/loopisme/harnis)
+
 This repo is the **stdio seatbelt** that ships with [Witnis](https://github.com/L00PLeGeNd/Witnis) (search **witnis-dev**, not witnis.se).
 
 Install the product, not this repo:
