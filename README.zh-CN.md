@@ -1,5 +1,7 @@
 # Harnis
 
+[![L00PLeGeNd/Harnis MCP server](https://glama.ai/mcp/servers/L00PLeGeNd/Harnis/badges/score.svg)](https://glama.ai/mcp/servers/L00PLeGeNd/Harnis)
+
 本仓库是 [Witnis](https://github.com/L00PLeGeNd/Witnis)（搜索 **witnis-dev**）附带的 **stdio 安全带**，不是独立产品品牌。
 
 ## 怎么装（跟 Witnis 一起）

@@ -2,6 +2,8 @@
 
 [中文说明](README.zh-CN.md) · Gitee: [loopisme/harnis](https://gitee.com/loopisme/harnis)
 
+[![L00PLeGeNd/Harnis MCP server](https://glama.ai/mcp/servers/L00PLeGeNd/Harnis/badges/score.svg)](https://glama.ai/mcp/servers/L00PLeGeNd/Harnis)
+
 This repo is the **stdio seatbelt** that ships with [Witnis](https://github.com/L00PLeGeNd/Witnis) (search **witnis-dev**, not witnis.se).
 
 Install the product, not this repo:
